@@ -2,7 +2,7 @@
 
 ## Candidate
 - Name: Kanzedin Akmel
-- Approximate time spent:
+- Approximate time spent: 75 minutes 
 
 ---
 
